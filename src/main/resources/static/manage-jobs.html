@@ -1,0 +1,153 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manage Jobs - Admin</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="dashboard-container">
+
+        <aside class="sidebar">
+
+            <div class="sidebar-logo">
+                Placement Portal
+            </div>
+
+            <nav class="sidebar-nav">
+                <a href="admin-dashboard.html">Dashboard</a>
+                <a href="manage-students.html">Manage Students</a>
+                <a href="manage-companies.html">Manage Companies</a>
+                <a href="manage-jobs.html" class="active">Manage Jobs</a>
+                <a href="manage-applications.html">Manage Applications</a>
+            </nav>
+
+            <div class="sidebar-footer">
+                <button id="logoutButton" class="logout-button">
+                    Logout
+                </button>
+            </div>
+
+        </aside>
+
+        <main class="dashboard-main">
+
+            <header class="dashboard-header">
+                <div>
+                    <h2>Manage Jobs</h2>
+                    <p>Add and manage placement opportunities</p>
+                </div>
+            </header>
+
+            <div class="dashboard-content">
+
+                <!-- Add Job Section -->
+                <section class="applications-section">
+
+                    <div class="section-header">
+                        <h2>Add New Job</h2>
+
+                        <button type="button" id="addJobButton"
+                                class="login-button">
+                            Add Job
+                        </button>
+                    </div>
+
+                    <div id="addJobSection" style="display: none;">
+
+                        <form id="addJobForm">
+
+                            <label for="company">Company</label>
+                            <select id="company" required>
+                                <option value="">Select Company</option>
+                            </select>
+
+                            <label for="jobTitle">Job Title</label>
+                            <input type="text" id="jobTitle"
+                                   placeholder="Enter job title" required>
+
+                            <label for="description">Description</label>
+                            <textarea id="description"
+                                      placeholder="Enter job description"
+                                      rows="4"></textarea>
+
+                            <label for="minCgpa">Minimum CGPA</label>
+                            <input type="number" id="minCgpa"
+                                   min="0" max="10" step="0.01"
+                                   placeholder="Enter minimum CGPA" required>
+
+                            <label for="department">Department</label>
+                            <input type="text" id="department"
+                                   placeholder="Enter department" required>
+
+                            <label for="graduationYear">Graduation Year</label>
+                            <input type="number" id="graduationYear"
+                                   min="2020" max="2100"
+                                   placeholder="Enter graduation year" required>
+
+                            <label for="lastDate">Application Deadline</label>
+                            <input type="date" id="lastDate" required>
+
+                            <button type="submit" class="login-button">
+                                Save Job
+                            </button>
+
+                            <button type="button" id="cancelJobButton"
+                                    class="logout-button">
+                                Cancel
+                            </button>
+
+                        </form>
+
+                    </div>
+
+                </section>
+
+                <!-- Job List -->
+                <section class="applications-section">
+
+                    <h2>Job List</h2>
+
+                    <div class="table-container">
+
+                        <table class="applications-table">
+
+                            <thead>
+                                <tr>
+                                    <th>Job ID</th>
+                                    <th>Company</th>
+                                    <th>Job Title</th>
+                                    <th>Department</th>
+                                    <th>Minimum CGPA</th>
+                                    <th>Graduation Year</th>
+                                    <th>Deadline</th>
+                                    <th>Action</th>
+                                </tr>
+                            </thead>
+
+                            <tbody id="jobTableBody">
+                                <tr>
+                                    <td colspan="8">Loading jobs...</td>
+                                </tr>
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+                </section>
+
+            </div>
+
+        </main>
+
+    </div>
+
+    <script src="js/common.js"></script>
+    <script src="js/manage-jobs.js"></script>
+
+</body>
+</html>

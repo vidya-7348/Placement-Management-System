@@ -1,0 +1,85 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Complete Student Profile | Placement Management System</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="login-container">
+
+        <!-- Left Branding Panel -->
+        <div class="login-left">
+
+            <div class="logo">
+                <span class="cap-icon">🎓</span>
+            </div>
+
+            <h1>Complete Your<br>Student Profile</h1>
+
+            <p class="tagline">One Step Closer to Your Career</p>
+
+            <div class="student-image"></div>
+
+        </div>
+
+        <!-- Right Profile Form -->
+        <div class="login-right">
+
+            <div class="login-form-container">
+
+                <h2>Student Details</h2>
+
+                <p class="welcome-text">
+                    Please provide your academic and contact information.
+                </p>
+
+                <form id="studentProfileForm">
+
+                    <div class="input-group">
+                        <input type="text" id="rollNumber"
+                            placeholder="Roll Number" required>
+                    </div>
+
+                    <div class="input-group">
+                        <input type="text" id="department"
+                            placeholder="Department" required>
+                    </div>
+
+                    <div class="input-group">
+                        <input type="number" id="graduationYear"
+                            placeholder="Graduation Year"
+                            min="2020" max="2035" required>
+                    </div>
+
+                    <div class="input-group">
+                        <input type="number" id="cgpa"
+                            placeholder="CGPA (0 - 10)"
+                            min="0" max="10" step="0.01" required>
+                    </div>
+
+                    <div class="input-group">
+                        <input type="tel" id="phone"
+                            placeholder="10-digit Phone Number"
+                            pattern="[0-9]{10}" required>
+                    </div>
+
+                    <button type="submit" class="login-button">
+                        Save Profile
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </div>
+    <script src="js/student-profile.js"></script>
+</body>
+</html>

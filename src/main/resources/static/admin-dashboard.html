@@ -1,0 +1,171 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard | Placement Management System</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="dashboard-container">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+
+            <div class="sidebar-logo">
+                🎓 Placement System
+            </div>
+
+            <nav class="sidebar-nav">
+                <a href="admin-dashboard.html" class="active">
+                    <span>🏠</span> Dashboard
+                </a>
+
+                <a href="manage-students.html">
+                    <span>👨‍🎓</span> Manage Students
+                </a>
+
+                <a href="manage-companies.html">
+                    <span>🏢</span> Manage Companies
+                </a>
+
+                <a href="manage-jobs.html">
+                    <span>💼</span> Manage Jobs
+                </a>
+
+                <a href="manage-applications.html">
+                    <span>📄</span> Applications
+                </a>
+            </nav>
+
+            <div class="sidebar-footer">
+                <button type="button" id="logoutButton" class="logout-button">
+                    🚪 Logout
+                </button>
+            </div>
+
+        </aside>
+
+        <!-- Main Content -->
+        <main class="dashboard-main">
+
+            <header class="dashboard-header">
+                <div>
+                    <h2>Admin Dashboard</h2>
+                    <p>Manage your placement activities</p>
+                </div>
+
+                <div class="header-profile">
+                    <span>Administrator</span>
+                    <div class="profile-icon">
+                        👤
+                    </div>
+                </div>
+            </header>
+
+            <!-- Dashboard Content -->
+            <section class="dashboard-content">
+
+                <div class="welcome-section">
+                    <h1>Welcome, Admin!</h1>
+                    <p>
+                        Monitor students, companies, job opportunities and applications.
+                    </p>
+                </div>
+
+                <!-- Statistics -->
+                <div class="stats-container">
+
+                    <div class="stat-card">
+                        <div class="stat-icon">👨‍🎓</div>
+                        <div>
+                            <h3 id="totalStudents">Loading...</h3>
+                            <p>Total Students</p>
+                        </div>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon">🏢</div>
+                        <div>
+                            <h3 id="totalCompanies">Loading...</h3>
+                            <p>Total Companies</p>
+                        </div>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon">💼</div>
+                        <div>
+                            <h3 id="totalJobs">Loading...</h3>
+                            <p>Total Jobs</p>
+                        </div>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon">📄</div>
+                        <div>
+                            <h3 id="totalApplications">Loading...</h3>
+                            <p>Total Applications</p>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Management Section -->
+                <div class="quick-actions">
+
+                    <h2>Management</h2>
+
+                    <div class="action-container">
+
+                        <a href="manage-students.html" class="action-card">
+                            <div class="action-icon">👨‍🎓</div>
+                            <h3>Manage Students</h3>
+                            <p>
+                                View and manage registered student profiles.
+                            </p>
+                            <span>Manage Students →</span>
+                        </a>
+
+                        <a href="manage-companies.html" class="action-card">
+                            <div class="action-icon">🏢</div>
+                            <h3>Manage Companies</h3>
+                            <p>
+                                Add, update and manage company information.
+                            </p>
+                            <span>Manage Companies →</span>
+                        </a>
+
+                        <a href="manage-jobs.html" class="action-card">
+                            <div class="action-icon">💼</div>
+                            <h3>Manage Jobs</h3>
+                            <p>
+                                Create and manage placement opportunities.
+                            </p>
+                            <span>Manage Jobs →</span>
+                        </a>
+
+                        <a href="manage-applications.html" class="action-card">
+                            <div class="action-icon">📄</div>
+                            <h3>Manage Applications</h3>
+                            <p>
+                                Review applications and update their status.
+                            </p>
+                            <span>View Applications →</span>
+                        </a>
+
+                    </div>
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="js/common.js"></script>
+    <script src="js/admin.js"></script>
+
+</body>
+</html>

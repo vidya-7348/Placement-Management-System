@@ -1,0 +1,156 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Applications | Placement Management System</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <div class="dashboard-container">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+
+            <div class="sidebar-logo">
+                🎓 Placement System
+            </div>
+
+            <nav class="sidebar-nav">
+                <a href="student-dashboard.html">
+                    <span>🏠</span> Dashboard
+                </a>
+
+                <a href="jobs.html">
+                    <span>💼</span> Browse Jobs
+                </a>
+
+                <a href="applications.html" class="active">
+                    <span>📄</span> My Applications
+                </a>
+
+                <a href="profile.html">
+                    <span>👤</span> My Profile
+                </a>
+            </nav>
+
+            <div class="sidebar-footer">
+                <button type="button" id="logoutButton" class="logout-button">
+                    🚪 Logout
+                </button>
+            </div>
+
+        </aside>
+
+        <!-- Main Content -->
+        <main class="dashboard-main">
+
+            <!-- Header -->
+            <header class="dashboard-header">
+
+                <div>
+                    <h2>My Applications</h2>
+                    <p>Track your placement applications</p>
+                </div>
+
+                <!-- Profile Dropdown -->
+                <div class="header-profile">
+
+                    <span id="studentName">Student</span>
+
+                    <div class="profile-dropdown">
+
+                        <button type="button" class="profile-icon" id="profileButton">
+                            👤
+                        </button>
+
+                        <div class="dropdown-menu" id="profileMenu">
+                            <a href="profile.html">My Profile</a>
+
+                            <button type="button" id="dropdownLogout">
+                                Logout
+                            </button>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </header>
+
+            <!-- Applications Content -->
+            <section class="dashboard-content">
+
+                <div class="welcome-section">
+                    <h1>Application History</h1>
+
+                    <p>
+                        View all the jobs you have applied for and track their status.
+                    </p>
+                </div>
+
+                <!-- Application Statistics -->
+                <div class="application-stats">
+
+                    <div class="application-stat-card">
+                        <h3 id="totalApplications">Loading...</h3>
+                        <p>Total Applications</p>
+                    </div>
+
+                    <div class="application-stat-card">
+                        <h3 id="pendingApplications">Loading...</h3>
+                        <p>Pending</p>
+                    </div>
+
+                    <div class="application-stat-card">
+                        <h3 id="shortlistedApplications">Loading...</h3>
+                        <p>Shortlisted</p>
+                    </div>
+
+                </div>
+
+                <!-- Applications Table -->
+                <div class="applications-section">
+
+                    <h2>Application Details</h2>
+
+                    <div class="table-container">
+
+                        <table class="applications-table">
+
+                            <thead>
+                                <tr>
+                                    <th>Job Title</th>
+                                    <th>Company</th>
+                                    <th>Applied Date</th>
+                                    <th>Status</th>
+                                </tr>
+                            </thead>
+
+                            <tbody id="applicationTableBody">
+                                <tr>
+                                    <td colspan="4">Loading applications...</td>
+                                </tr>
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="js/common.js"></script>
+    <script src="js/applications.js"></script>
+
+</body>
+</html>

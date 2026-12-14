@@ -1,0 +1,117 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manage Students | Placement Management System</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <div class="dashboard-container">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+
+            <div class="sidebar-logo">
+                🎓 Placement System
+            </div>
+
+            <nav class="sidebar-nav">
+                <a href="admin-dashboard.html">
+                    <span>🏠</span> Dashboard
+                </a>
+
+                <a href="manage-students.html" class="active">
+                    <span>👨‍🎓</span> Manage Students
+                </a>
+
+                <a href="manage-companies.html">
+                    <span>🏢</span> Manage Companies
+                </a>
+
+                <a href="manage-jobs.html">
+                    <span>💼</span> Manage Jobs
+                </a>
+
+                <a href="manage-applications.html">
+                    <span>📄</span> Applications
+                </a>
+            </nav>
+
+            <div class="sidebar-footer">
+                <button type="button" id="logoutButton" class="logout-button">
+                    🚪 Logout
+                </button>
+            </div>
+
+        </aside>
+
+        <!-- Main Content -->
+        <main class="dashboard-main">
+
+            <header class="dashboard-header">
+                <div>
+                    <h2>Manage Students</h2>
+                    <p>View and manage registered student profiles</p>
+                </div>
+
+                <div class="header-profile">
+                    <span>Administrator</span>
+                    <div class="profile-icon">👤</div>
+                </div>
+            </header>
+
+            <section class="dashboard-content">
+
+                <div class="welcome-section">
+                    <h1>Student Management</h1>
+                    <p>View all registered students in the placement system.</p>
+                </div>
+
+                <div class="applications-section">
+
+                    <h2>Registered Students</h2>
+
+                    <div class="table-container">
+
+                        <table class="applications-table">
+
+                            <thead>
+                                <tr>
+                                    <th>Name</th>
+                                    <th>Email</th>
+                                    <th>Roll Number</th>
+                                    <th>Department</th>
+                                    <th>Graduation Year</th>
+                                    <th>CGPA</th>
+                                    <th>Action</th>
+                                </tr>
+                            </thead>
+
+                            <tbody id="studentTableBody">
+                                <tr>
+                                    <td colspan="7">Loading students...</td>
+                                </tr>
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="js/common.js"></script>
+    <script src="js/manage-students.js"></script>
+
+</body>
+</html>

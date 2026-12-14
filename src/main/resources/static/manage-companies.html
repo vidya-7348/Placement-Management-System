@@ -1,0 +1,134 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manage Companies - Admin</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="dashboard-container">
+
+        <aside class="sidebar">
+
+            <div class="sidebar-logo">
+                Placement Portal
+            </div>
+
+            <nav class="sidebar-nav">
+                <a href="admin-dashboard.html">Dashboard</a>
+                <a href="manage-students.html">Manage Students</a>
+                <a href="manage-companies.html" class="active">Manage Companies</a>
+                <a href="manage-jobs.html">Manage Jobs</a>
+                <a href="manage-applications.html">Manage Applications</a>
+            </nav>
+
+            <div class="sidebar-footer">
+                <button id="logoutButton" class="logout-button">
+                    Logout
+                </button>
+            </div>
+
+        </aside>
+
+        <main class="dashboard-main">
+
+            <header class="dashboard-header">
+                <div>
+                    <h2>Manage Companies</h2>
+                    <p>Add and manage registered companies</p>
+                </div>
+            </header>
+
+            <div class="dashboard-content">
+
+                <!-- Add Company Section -->
+                <section class="applications-section">
+
+                    <h2>Add New Company</h2>
+
+                    <button type="button" id="addCompanyButton"
+                            class="login-button">
+                        Add Company
+                    </button>
+
+                    <div id="addCompanySection" style="display: none;">
+
+                        <form id="addCompanyForm">
+
+                            <label for="companyName">Company Name</label>
+                            <input type="text" id="companyName"
+                                   placeholder="Enter company name" required>
+
+                            <label for="location">Location</label>
+                            <input type="text" id="location"
+                                   placeholder="Enter company location" required>
+
+                            <label for="email">Email</label>
+                            <input type="email" id="email"
+                                   placeholder="Enter company email" required>
+
+                            <label for="website">Website</label>
+                            <input type="url" id="website"
+                                   placeholder="Enter company website" required>
+
+                            <button type="submit" class="login-button">
+                                Save Company
+                            </button>
+
+                            <button type="button" id="cancelCompanyButton"
+                                    class="logout-button">
+                                Cancel
+                            </button>
+
+                        </form>
+
+                    </div>
+
+                </section>
+
+                <!-- Company List Section -->
+                <section class="applications-section">
+
+                    <h2>Company List</h2>
+
+                    <div class="table-container">
+
+                        <table class="applications-table">
+
+                            <thead>
+                                <tr>
+                                    <th>Company ID</th>
+                                    <th>Company Name</th>
+                                    <th>Location</th>
+                                    <th>Email</th>
+                                    <th>Website</th>
+                                    <th>Action</th>
+                                </tr>
+                            </thead>
+
+                            <tbody id="companyTableBody">
+                                <tr>
+                                    <td colspan="6">Loading companies...</td>
+                                </tr>
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+                </section>
+
+            </div>
+
+        </main>
+
+    </div>
+
+    <script src="js/common.js"></script>
+    <script src="js/manage-companies.js"></script>
+
+</body>
+</html>
